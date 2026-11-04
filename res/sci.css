@@ -1,7 +1,7 @@
 @import url('fonts.css');
 
 :root {
-    --page-updated: "29 September 2026";
+    --page-updated: "4 November 2026";
 }
 
 .page-updated-date::after {
